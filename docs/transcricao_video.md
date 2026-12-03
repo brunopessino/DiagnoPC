@@ -1,8 +1,8 @@
 # Transcrição do vídeo — DiagnoPC
 
-**Link do vídeo (não listado no YouTube):** *[colar aqui o link depois de publicar]*
+**Link do vídeo (não listado no YouTube):** https://youtu.be/jsbxPqbotPU
 
-**Duração prevista:** cerca de 7 minutos. A transcrição segue os mesmos blocos do vídeo.
+**Duração:** 7 minutos. O vídeo é **legendado**: as legendas exibem o texto abaixo, nos mesmos blocos e tempos.
 
 ---
 

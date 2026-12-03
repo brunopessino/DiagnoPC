@@ -9,8 +9,8 @@ por cada regra, linha de código, teste e afirmação deste trabalho.
 | Campo | Registro |
 |---|---|
 | **Nome da ferramenta** | Claude (Anthropic) |
-| **Finalidade** | Auxílio na programação em Python, na escrita dos testes e da documentação, na adequação do projeto às orientações da A4 e na pesquisa de fontes oficiais. |
-| **Arquivos ou trechos afetados** | `src/`, `tests/test_sistema.py`, `README.md` e os arquivos de `docs/`. |
+| **Finalidade** | Auxílio na programação em Python, na escrita dos testes e da documentação, na adequação do projeto às orientações da A4, na pesquisa de fontes oficiais e na montagem do vídeo de demonstração (telas e legendas geradas a partir do roteiro em `docs/transcricao_video.md`). |
+| **Arquivos ou trechos afetados** | `src/`, `tests/test_sistema.py`, `README.md`, os arquivos de `docs/` e as telas do vídeo de demonstração. |
 | **O que o autor revisou ou alterou** | O autor definiu o tema, o escopo e as regras a partir do seu relatório de proposta; decidiu pela interface web e pelo nome DiagnoPC; revisou as regras, os casos de teste e as explicações geradas pelo sistema; publicou o projeto no GitHub. |
 | **Como o resultado foi validado** | O autor executou no próprio computador (Windows, Python 3.13.5) `python tests/test_sistema.py` (19 de 19 testes aprovados) e `python src/executar.py --exemplos`, comparando a saída com `docs/tabela_de_decisao.md`; usou o modo interativo e a interface web; conferiu os links das sete fontes on-line em 28/11/2026. |
 
